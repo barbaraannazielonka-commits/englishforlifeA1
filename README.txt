@@ -1,0 +1,2 @@
+Extract all files. Open index.html in Edge or Chrome, or upload index.html, course.js and assets/ to GitHub Pages. All 35 lessons and 17 illustrations are included. 244 original matching backup recordings remain; revised texts require an English browser voice. Scores stay in the browser.
+Final test: 50 points, 10 per chapter; separate saved test results. New listening passages use browser voices; the transcript is available as an alternative.
